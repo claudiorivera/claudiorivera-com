@@ -1,4 +1,5 @@
 ---
+
 title: "Pair Programming"
 date: 2021-04-06
 category: "tech"
