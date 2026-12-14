@@ -42,7 +42,7 @@
 	"devDependencies": {
 		"gray-matter": "4.0.3",
 		"playwright": "1.66.0",
-		"tsx": "4.23.15",
+		"tsx": "4.23.16",
 		"typescript": "6.0.3"
 	}
 }
